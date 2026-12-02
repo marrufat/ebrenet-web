@@ -3,145 +3,253 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>EBRE NET - Limpieza profesional</title>
+    <meta
+      name="description"
+      content="EBRE NET te ayuda a mantener hogares, comunidades y oficinas siempre a punto."
+    />
+    <title>EBRE NET | Limpieza con mimo</title>
     <link rel="stylesheet" href="css/style.css" />
-    <script src="js/script.js"></script>
+    <script src="js/script.js" defer></script>
   </head>
   <body>
     <header class="header">
-      <div class="logo">
-        <h1>EBRE NET ✨</h1>
-      </div>
+      <div class="header-inner">
+        <a class="logo" href="#inicio" aria-label="EBRE NET, inicio">
+          <span class="logo-mark" aria-hidden="true">✦</span>
+          <span>EBRE NET</span>
+        </a>
 
-      <nav class="navegacion">
-        <a href="#inicio" data-es="Inicio" data-ca="Inici">Inicio</a>
-        <a href="#servicios" data-es="Servicios" data-ca="Serveis">Servicios</a>
-        <a href="#galeria" data-es="Galería" data-ca="Galeria">Galería</a>
-        <a href="#contacto" data-es="Contacto" data-ca="Contacte">Contacto</a>
-      </nav>
+        <nav class="navegacion" aria-label="Navegación principal">
+          <a href="#inicio" data-es="Inicio" data-ca="Inici">Inicio</a>
+          <a href="#servicios" data-es="Servicios" data-ca="Serveis">
+            Servicios
+          </a>
+          <a href="#galeria" data-es="Galería" data-ca="Galeria">Galería</a>
+          <a href="#contacto" data-es="Contacto" data-ca="Contacte">
+            Contacto
+          </a>
+        </nav>
 
-      <div class="idiomas">
-        <button onclick="cambiarIdioma('es')">ES</button>
-        <button onclick="cambiarIdioma('ca')">CA</button>
+        <div class="idiomas" aria-label="Idioma">
+          <button type="button" onclick="cambiarIdioma('es')">ES</button>
+          <button type="button" onclick="cambiarIdioma('ca')">CA</button>
+        </div>
       </div>
     </header>
 
-    <h2
-      id="inicio"
-      data-es="¿La limpieza te quita tiempo? Nos encargamos nosotros🩷"
-      data-ca="La neteja et trau temps? Ens encarreguem nosaltres🩷"
-    >
-      ¿La limpieza te quita tiempo? Nos encargamos nosotros🩷
-    </h2>
-
-    <p
-      data-es="Cuéntanos qué necesitas y te preparamos un presupuesto."
-      data-ca="Explica'ns què necessites i et preparem un pressupost."
-    >
-      Cuéntanos qué necesitas y te preparamos un presupuesto.
-    </p>
-    <br />
-    <a
-      href="mailto:ebrenet24@gmail.com?subject=Solicitud%20de%20presupuesto"
-      class="boton-presupuesto"
-    >
-      Pide tu presupuesto✨
-    </a>
-
-    <section class="servicios">
-      <h2
-        id="servicios"
-        data-es="¿Qué podemos limpiar?."
-        data-ca="¿Qué podem netejar?"
-      >
-        ¿Qué podemos limpiar?
-      </h2>
-      <p>Nos ocupamos de dejarlo todo impecable.</p>
-
-      <div class="contenedor-servicios">
-        <div class="tarjeta">
-          <span>🏠</span>
-          <h3 data-es="Hogares" data-ca="Llars.">Hogares</h3>
-          <p
-            data-es="Tu casa siempre apunto."
-            data-ca="Casa teva sempre apunt."
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span data-es="Limpieza fácil, días más ligeros"
+              data-ca="Neteja fàcil, dies més lleugers">
+              Limpieza fácil, días más ligeros
+            </span>
+          </p>
+          <h1
+            data-es="Tú disfruta de tu espacio. Nosotros lo dejamos a punto."
+            data-ca="Tu gaudeix del teu espai. Nosaltres el deixem a punt."
           >
-            Tu casa siempre a punto.
-          </p>
-        </div>
-
-        <div class="tarjeta">
-          <span>🏢</span>
-          <h3 data-es="Comunidades." data-ca="omunitats">Comunidades</h3>
-          <p>Espacios compartidos limpios.</p>
-        </div>
-
-        <div class="tarjeta">
-          <span>🖥️</span>
-          <h3 data-es="Oficinas." data-ca="Oficines.">Oficinas</h3>
-          <p data-es="Un entorno agradable." data-ca="Un entorn agradable">
-            Un entorno agradable.
-          </p>
-        </div>
-
-        <div class="tarjeta">
-          <span>🧹</span>
-          <h3 data-es="Final de obra." data-ca="Final de obres.">
-            Final de obra
-          </h3>
-          <p
-            data-es="Todo listo para estrenar."
-            data-ca="Tot llest per a estrenar."
+            Tú disfruta de tu espacio. Nosotros lo dejamos a punto.
+          </h1>
+          <p class="hero-description"
+            data-es="Hogares, comunidades y oficinas: cuéntanos qué necesitas y nos ponemos manos a la obra."
+            data-ca="Llars, comunitats i oficines: explica'ns què necessites i ens hi posem."
           >
-            Todo listo para estrenar.
+            Hogares, comunidades y oficinas: cuéntanos qué necesitas y nos
+            ponemos manos a la obra.
+          </p>
+          <div class="hero-actions">
+            <a
+              class="boton boton-principal"
+              href="mailto:ebrenet24@gmail.com?subject=Solicitud%20de%20presupuesto"
+            >
+              <span data-es="Pide tu presupuesto" data-ca="Demana pressupost">
+                Pide tu presupuesto
+              </span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a
+              class="boton-enlace"
+              href="#servicios"
+            >
+              <span data-es="Ver servicios" data-ca="Veure serveis">
+                Ver servicios
+              </span>
+              <span aria-hidden="true">↓</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="hero-orbit orbit-one"></div>
+          <div class="hero-orbit orbit-two"></div>
+          <div class="sparkle sparkle-one">✦</div>
+          <div class="sparkle sparkle-two">✧</div>
+          <div class="hero-card">
+            <div class="hero-illustration">
+              <span class="bubble bubble-one"></span>
+              <span class="bubble bubble-two"></span>
+              <span class="cleaning-emoji">🧽</span>
+            </div>
+            <p class="hero-card-label"
+              data-es="Un espacio limpio se nota"
+              data-ca="Un espai net es nota"
+            >
+              Un espacio limpio se nota
+            </p>
+            <p class="hero-card-caption"
+              data-es="Y se disfruta todavía más."
+              data-ca="I encara es gaudeix més."
+            >
+              Y se disfruta todavía más.
+            </p>
+          </div>
+          <div class="hero-sticker">
+            <span aria-hidden="true">✨</span>
+            <span data-es="Todo a punto" data-ca="Tot a punt">Todo a punto</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section servicios" id="servicios">
+        <div class="section-heading">
+          <p class="eyebrow"
+            data-es="Nos ponemos manos a la obra"
+            data-ca="Ens posem mans a l'obra"
+          >
+            Nos ponemos manos a la obra
+          </p>
+          <h2
+            data-es="¿Qué podemos limpiar?"
+            data-ca="Què podem netejar?"
+          >
+            ¿Qué podemos limpiar?
+          </h2>
+          <p
+            data-es="Cada espacio tiene lo suyo. Dinos cuál es el tuyo."
+            data-ca="Cada espai té el seu què. Digues-nos quin és el teu."
+          >
+            Cada espacio tiene lo suyo. Dinos cuál es el tuyo.
           </p>
         </div>
-      </div>
-    </section>
 
-    <section class="galeria" id="galeria">
-      <h2
-        data-es="Un vistazo a nuestro trabajo ✨"
-        data-ca="Un cop d'ull a la nostra feina ✨"
-      >
-        Un vistazo a nuestro trabajo ✨
-      </h2>
-      <p
-        data-es="Espacios limpios, listos para disfrutar."
-        data-ca="Espais nets, a punt per gaudir."
-      >
-        Espacios limpios, listos para disfrutar.
-      </p>
+        <div class="contenedor-servicios">
+          <article class="tarjeta">
+            <span class="service-icon icon-blue" aria-hidden="true">🏠</span>
+            <h3 data-es="Hogares" data-ca="Llars">Hogares</h3>
+            <p
+              data-es="Para que vuelvas a disfrutar de tu espacio."
+              data-ca="Perquè tornis a gaudir del teu espai."
+            >
+              Para que vuelvas a disfrutar de tu espacio.
+            </p>
+          </article>
+          <article class="tarjeta">
+            <span class="service-icon icon-pink" aria-hidden="true">🏢</span>
+            <h3 data-es="Comunidades" data-ca="Comunitats">Comunidades</h3>
+            <p
+              data-es="Zonas comunes limpias y agradables."
+              data-ca="Zones comunes netes i agradables."
+            >
+              Zonas comunes limpias y agradables.
+            </p>
+          </article>
+          <article class="tarjeta">
+            <span class="service-icon icon-pink" aria-hidden="true">💻</span>
+            <h3 data-es="Oficinas" data-ca="Oficines">Oficinas</h3>
+            <p
+              data-es="Un entorno agradable para trabajar."
+              data-ca="Un entorn agradable per treballar."
+            >
+              Un entorno agradable para trabajar.
+            </p>
+          </article>
+          <article class="tarjeta">
+            <span class="service-icon icon-blue" aria-hidden="true">🧹</span>
+            <h3 data-es="Final de obra" data-ca="Final d'obra">Final de obra</h3>
+            <p
+              data-es="Quitamos el polvo y dejamos todo listo."
+              data-ca="Traiem la pols i ho deixem tot a punt."
+            >
+              Quitamos el polvo y dejamos todo listo.
+            </p>
+          </article>
+        </div>
+      </section>
 
-      <div class="contenedor-galeria">
+      <section class="section galeria" id="galeria">
+        <div class="section-heading">
+          <p class="eyebrow"
+            data-es="Un vistazo a nuestro trabajo"
+            data-ca="Un cop d'ull a la nostra feina"
+          >
+            Un vistazo a nuestro trabajo
+          </p>
+          <h2
+            data-es="Pronto, espacios que hablan por sí solos."
+            data-ca="Aviat, espais que parlen per si sols."
+          >
+            Pronto, espacios que hablan por sí solos.
+          </h2>
+        </div>
         <div class="galeria-pendiente">
-          <span aria-hidden="true">📸</span>
+          <span class="gallery-icon" aria-hidden="true">📸</span>
           <p
-            data-es="Pronto añadiremos fotos de nuestros trabajos."
-            data-ca="Aviat hi afegirem fotos dels nostres treballs."
+            data-es="Estamos preparando fotos reales de nuestros trabajos. ¡Vuelve pronto!"
+            data-ca="Estem preparant fotos reals de la nostra feina. Torna aviat!"
           >
-            Pronto añadiremos fotos de nuestros trabajos.
+            Estamos preparando fotos reales de nuestros trabajos. ¡Vuelve
+            pronto!
           </p>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section id="contacto">
-      <h2>¿Hablamos?</h2>
-      <p
-        data-es="Cuéntanos qué necesitas y te preparamos un presupuesto."
-        data-ca="Explica'ns què necessites i et preparem un pressupost."
-      >
-        Cuéntanos qué necesitas y te preparamos un presupuesto.
-      </p>
-      <a
-        class="boton-presupuesto"
-        href="mailto:ebrenet24@gmail.com?subject=Solicitud%20de%20presupuesto"
-        data-es="Pide tu presupuesto ✨"
-        data-ca="Demana pressupost ✨"
-      >
-        Pide tu presupuesto ✨
+      <section class="contacto-wrap" id="contacto">
+        <div class="contacto-panel">
+          <div>
+            <p class="eyebrow"
+              data-es="¿Lo dejamos a punto?"
+              data-ca="Ho deixem a punt?"
+            >
+              ¿Lo dejamos a punto?
+            </p>
+            <h2
+              data-es="Cuéntanos qué necesitas y te preparamos un presupuesto."
+              data-ca="Explica'ns què necessites i et preparem un pressupost."
+            >
+              Cuéntanos qué necesitas y te preparamos un presupuesto.
+            </h2>
+            <p
+              data-es="Sin complicaciones: escríbenos y hablamos."
+              data-ca="Sense complicacions: escriu-nos i en parlem."
+            >
+              Sin complicaciones: escríbenos y hablamos.
+            </p>
+          </div>
+          <a
+            class="boton boton-claro"
+            href="mailto:ebrenet24@gmail.com?subject=Solicitud%20de%20presupuesto"
+          >
+            <span data-es="Escríbenos" data-ca="Escriu-nos">
+              Escríbenos
+            </span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a class="logo logo-footer" href="#inicio">
+        <span class="logo-mark" aria-hidden="true">✦</span>
+        <span>EBRE NET</span>
       </a>
-    </section>
+      <p data-es="Limpieza con mimo ✨" data-ca="Neteja amb cura ✨">
+        Limpieza con mimo ✨
+      </p>
+      <a href="mailto:ebrenet24@gmail.com">ebrenet24@gmail.com</a>
+    </footer>
   </body>
 </html>
